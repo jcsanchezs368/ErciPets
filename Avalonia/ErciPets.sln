@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErciPets", "ErciPets\ErciPets.csproj", "{D9DE84AA-AAAC-4B72-B92C-E0724C852105}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErciPets.Android", "ErciPets.Android\ErciPets.Android.csproj", "{ECA31400-0180-4EC1-A68F-941C17CD5B22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErciPets.Desktop", "ErciPets.Desktop\ErciPets.Desktop.csproj", "{BFC5F053-9300-4613-9242-DAFD28D0D2D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErciPets.iOS", "ErciPets.iOS\ErciPets.iOS.csproj", "{CD5B3E6B-61CF-4C15-9D6F-901C50D1EE78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErciPets.Browser", "ErciPets.Browser\ErciPets.Browser.csproj", "{AADF5ED2-16E6-423A-B0F3-E92D63D7A8A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D9DE84AA-AAAC-4B72-B92C-E0724C852105}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9DE84AA-AAAC-4B72-B92C-E0724C852105}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9DE84AA-AAAC-4B72-B92C-E0724C852105}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9DE84AA-AAAC-4B72-B92C-E0724C852105}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECA31400-0180-4EC1-A68F-941C17CD5B22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECA31400-0180-4EC1-A68F-941C17CD5B22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECA31400-0180-4EC1-A68F-941C17CD5B22}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{ECA31400-0180-4EC1-A68F-941C17CD5B22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECA31400-0180-4EC1-A68F-941C17CD5B22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECA31400-0180-4EC1-A68F-941C17CD5B22}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{BFC5F053-9300-4613-9242-DAFD28D0D2D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFC5F053-9300-4613-9242-DAFD28D0D2D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFC5F053-9300-4613-9242-DAFD28D0D2D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFC5F053-9300-4613-9242-DAFD28D0D2D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD5B3E6B-61CF-4C15-9D6F-901C50D1EE78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD5B3E6B-61CF-4C15-9D6F-901C50D1EE78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD5B3E6B-61CF-4C15-9D6F-901C50D1EE78}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{CD5B3E6B-61CF-4C15-9D6F-901C50D1EE78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD5B3E6B-61CF-4C15-9D6F-901C50D1EE78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD5B3E6B-61CF-4C15-9D6F-901C50D1EE78}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{AADF5ED2-16E6-423A-B0F3-E92D63D7A8A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AADF5ED2-16E6-423A-B0F3-E92D63D7A8A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AADF5ED2-16E6-423A-B0F3-E92D63D7A8A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AADF5ED2-16E6-423A-B0F3-E92D63D7A8A9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

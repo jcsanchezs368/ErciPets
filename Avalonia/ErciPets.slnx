@@ -1,0 +1,11 @@
+﻿<Solution>
+  <Project Path="ErciPets.Android/ErciPets.Android.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="ErciPets.Browser/ErciPets.Browser.csproj" />
+  <Project Path="ErciPets.Desktop/ErciPets.Desktop.csproj" />
+  <Project Path="ErciPets.iOS/ErciPets.iOS.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="ErciPets/ErciPets.csproj" />
+</Solution>
