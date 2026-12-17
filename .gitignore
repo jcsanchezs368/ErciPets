@@ -1,0 +1,102 @@
+
+# ==========================================
+# AVALONIA / .NET
+# ==========================================
+
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.cache
+*.pdb
+*.dll
+*.exe
+
+*.nupkg
+*.snupkg
+packages/
+
+# ==========================================
+# SPRING BOOT / JAVA
+# ==========================================
+
+target/
+build/
+out/
+.gradle/
+
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+*.log
+logs/
+
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+
+# ==========================================
+# IDEs
+# ==========================================
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+.vscode/
+
+.project
+.classpath
+.settings/
+
+# ==========================================
+# SISTEMA OPERATIVO
+# ==========================================
+
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==========================================
+# VARIABLES DE ENTORNO Y SECRETOS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.p12
+*.jks
+
+# ==========================================
+# DOCKER
+# ==========================================
+
+*.pid
+*.seed
